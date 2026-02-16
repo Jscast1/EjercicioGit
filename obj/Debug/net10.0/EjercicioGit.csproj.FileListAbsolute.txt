@@ -1,0 +1,14 @@
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\bin\Debug\net10.0\EjercicioGit.exe
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\bin\Debug\net10.0\EjercicioGit.deps.json
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\bin\Debug\net10.0\EjercicioGit.runtimeconfig.json
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\bin\Debug\net10.0\EjercicioGit.dll
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\bin\Debug\net10.0\EjercicioGit.pdb
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.AssemblyInfoInputs.cache
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.AssemblyInfo.cs
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.csproj.CoreCompileInputs.cache
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.dll
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\refint\EjercicioGit.dll
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.pdb
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\EjercicioGit.genruntimeconfig.cache
+C:\Users\saidc\Desktop\Clase_POO\EjercicioGit\EjercicioGit\obj\Debug\net10.0\ref\EjercicioGit.dll
