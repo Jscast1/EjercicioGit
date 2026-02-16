@@ -8,7 +8,7 @@ namespace EjercicioGit
 		{
 			// Nombre: José Said Castillo Flores
 			// Cuenta: 20231900147
-			
+			//Ingenieria en sistemas
 
 			Console.WriteLine("Proyecto EjercicioGit funcionando correctamente.\r\n");
 			Saludo();
