@@ -10,7 +10,7 @@ namespace EjercicioGit
 			// Cuenta: 20231900147
 			//Ingenieria en sistemas
 
-			Console.WriteLine("Proyecto EjercicioGit funcionando correctamente.\r\n");
+			Console.WriteLine("Proyecto EjercicioGit.\r\n");
 			Saludo();
 		}
 
